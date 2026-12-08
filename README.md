@@ -32,6 +32,13 @@
 
 ---
 
+> [!WARNING]
+> **停止维护公告**
+>
+> 本仓库已停止维护。Supabase 服务器已过期，线上服务不可用。
+>
+> 如需继续使用，请自行部署并配置 Supabase 等服务后再运行。
+
 ## 宣传视频
 
 <video controls muted loop playsinline width="800" src="https://github.com/user-attachments/assets/40601ea8-1ba7-4dc5-beef-f12ec56d978e"></video>

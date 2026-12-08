@@ -32,6 +32,13 @@ Aggregate daily free quotas from 9 providers — Doubao / Qwen / Yuanbao / Dola 
 
 ---
 
+> [!WARNING]
+> **This repository is no longer maintained.**
+>
+> The Supabase server has expired and online services are unavailable.
+>
+> If you want to use it, please deploy and configure Supabase and other required services yourself.
+
 ## Demo Video
 
 <video controls muted loop playsinline width="800" src="https://github.com/user-attachments/assets/40601ea8-1ba7-4dc5-beef-f12ec56d978e"></video>
